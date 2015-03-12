@@ -42,6 +42,11 @@ Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD
 3. Enter the username "pi"
 4. Choose password at Initial method and typ your password "raspberry"
 
+When you are booted. you see this (voeg screenshot toe///
+
+Press on Expand filesystem so the space on your MicroSD is all usable.
+
+
 
 
 
