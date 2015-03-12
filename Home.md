@@ -2,7 +2,7 @@ Welcome to the PhotoBooth wiki!
 
 # Instalation of Raspberry Pi 2
 
-***Requirements***
+**Requirements**
 
 * 1 Raspberry 2 model 4
 * 1 8GB MicroSD
@@ -13,22 +13,23 @@ Welcome to the PhotoBooth wiki!
 * 1 USB keyboard
 * 1 HDMI cable + screen
 * Win32
+
 **Download and write the Raspian Linux image**
 
 Download the latest version of [Raspian](http://www.raspberrypi.org/downloads/). 
 
 _We used RASPBIAN_
 
-_Debian Wheezy_
-_Version:February 2015_
-_Release date:2015-02-16_
-_Kernel version:3.18_
+_Debian Wheezy |_
+_Version:February 2015 |_
+_Release date:2015-02-16 |_
+_Kernel version:3.18 |_
 
 To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download). 
 Now unpack the Raspian compressed file. You will find an .IMG file.
 Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD and press write. (Add screenshots)
 
-* Boot the Pi
+### Boot the Pi
 
 
 
