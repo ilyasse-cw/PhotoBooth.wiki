@@ -23,15 +23,17 @@ _We used RASPBIAN_
 _Debian Wheezy |_
 _Version:February 2015 |_
 _Release date:2015-02-16 |_
-_Kernel version:3.18 |_
+_Kernel version:3.18 _
 
 To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download). 
 Now unpack the Raspian compressed file. You will find an .IMG file.
 Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD and press write. (Add screenshots)
 
-### Boot the Pi
-
-
+**Boot the Pi**
+* Plug the UTP cable in
+* Plug the HDMI cable in
+* Plug the USB keyboard in
+* Plug the USB mouse in
 
 
 
