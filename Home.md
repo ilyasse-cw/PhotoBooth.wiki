@@ -45,6 +45,10 @@ Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD
 When you are booted. you see this (voeg screenshot toe///
 
 Press on Expand filesystem so the space on your MicroSD is all usable.
+Go to Internationalization Options and change the keyboard layout. (find right way to do it.)
+Hit oke and reboot.
+Now Type sudo apt-get update.
+After that type sudo apt-get upgrade.
 
 
 
