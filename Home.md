@@ -50,6 +50,8 @@ Hit oke and reboot.
 Now Type sudo apt-get update.
 After that type sudo apt-get upgrade.
 
+Now you can 
+
 
 
 
