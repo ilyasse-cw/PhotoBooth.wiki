@@ -4,34 +4,34 @@ Welcome to the PhotoBooth wiki!
 
 ***Requirements***
 
--1 Raspberry 2 model 4
-
--1 8GB MicroSD
-
--1 Cardreader to read/write the MicroSD on a pc
-
--1 UTP cable
-
--1 windows laptop 
-
--1 USB mouse
-
--1 USB keyboard
-
--1 HDMI cable + screen
-
-
+* 1 Raspberry 2 model 4
+* 1 8GB MicroSD
+* 1 Cardreader to read/write the MicroSD on a pc
+* 1 UTP cable
+* 1 windows laptop 
+* 1 USB mouse
+* 1 USB keyboard
+* 1 HDMI cable + screen
+* Win32
 **Download and write the Raspian Linux image**
 
-Go To [Raspian](http://www.raspberrypi.org/downloads/) and download the latest version. 
+Download the latest version of [Raspian](http://www.raspberrypi.org/downloads/). 
 
-We used RASPBIAN
-* Debian Wheezy
-* Version:February 2015
-* Release date:2015-02-16
-* Default login:pi / raspberry
-* URL: raspbian.org
-* Kernel version:3.18
-* Release notes: Link
-* Pi Version supported:Pi 1 and 2
+_We used RASPBIAN_
+
+_Debian Wheezy_
+_Version:February 2015_
+_Release date:2015-02-16_
+_Kernel version:3.18_
+
+To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download). 
+Now unpack the Raspian compressed file. You will find an .IMG file.
+Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD and press write. (Add screenshots)
+
+* Boot the Pi
+
+
+
+
+
 
