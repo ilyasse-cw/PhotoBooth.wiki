@@ -25,7 +25,7 @@ _Version:February 2015 |_
 _Release date:2015-02-16 |_
 _Kernel version:3.18 _
 
-To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskimager/files/latest/download). 
+To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskiWmager/files/latest/download). 
 Now unpack the Raspian compressed file. You will find an .IMG file.
 Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD and press write. (Add screenshots)
 
@@ -34,6 +34,15 @@ Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD
 * Plug the HDMI cable in
 * Plug the USB keyboard in
 * Plug the USB mouse in
+
+**Boot the Pi headless**
+*download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
+1. Host: "Your IP address.
+2. Port: "22"
+3. Enter the username "pi"
+4. Choose password at Initial method and typ your password "raspberry"
+
+
 
 
 
