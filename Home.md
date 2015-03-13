@@ -33,7 +33,7 @@ To write the .img file on the Raspberry Pi we need [Win32 Disk Imager](http://so
 ![Win32DiskImager](http://i60.tinypic.com/3022q6a.png)
 
 ***
-# Boot Raspberry Pi
+## Boot Raspberry Pi
 ### Option A:
 
 **Boot Raspberry Pi with Cables**
@@ -63,7 +63,7 @@ Download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
 ![Bitvise](http://i57.tinypic.com/2eba0kw.png)
 
 ***
-# Setting up Raspberry Pi
+## Setting up Raspberry Pi
 
 When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv13y1.png)
 
@@ -72,6 +72,8 @@ When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv1
 * Go to "Internationalization Options" and change the keyboard layout. (find right way to do it i get eror.)
 
 * Hit "oke" and "reboot"
+
+### Updating & Upgrading packages
 
 * Now type `sudo apt-get update`
 
