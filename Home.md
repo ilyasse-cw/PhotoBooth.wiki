@@ -89,13 +89,19 @@ When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv1
 
 * Enter "ip address" 
 
+![externe bureaublad](http://i61.tinypic.com/dm8q5h.png)
+
 * Press "yes" when you get prompted about verification 
 
 * Enter username: "pi" 
 
 * Enter password: "raspberry"  **(Make sure keyboard layout is right)**
 
+![XRDP](http://i62.tinypic.com/10zpr9l.png)
+
 * Press "ok"
+
+***
 
 ### Alternativly you can download VNC server. 
 
