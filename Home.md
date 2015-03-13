@@ -65,7 +65,7 @@ Download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
 ***
 # Setting up Raspberry Pi
 
-When you are booted. you see this (voeg screenshot toe///
+When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv13y1.png)
 
 * Press on "Expand filesystem" (so the space on your MicroSD is all usable.)
 
@@ -80,7 +80,7 @@ When you are booted. you see this (voeg screenshot toe///
 **Install XRDP**
 
 
-type s`udo apt-get install xrdp`
+type `sudo apt-get install xrdp`
 
 when prompted hit "enter" or "y"
 
