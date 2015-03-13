@@ -22,10 +22,13 @@ _Version:February 2015|_
 _Release date:2015-02-16|_
 _Kernel version:3.18_
 
-To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskiWmager/files/latest/download). 
+To write the .img file on the Raspberry Pi we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskiWmager/files/latest/download). 
 
-Now unpack the Raspian compressed file. You will find an .IMG file.
-Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD and press write. (Add screenshots)
+* Unpack the Raspian compressed .img file.
+* Open Win32 Disk Imager 
+* Locate the .IMG file with it.
+* select your MicroSD.
+* Press write. (Add screenshots)
 
 **Boot the Pi**
 * Plug the UTP cable in
