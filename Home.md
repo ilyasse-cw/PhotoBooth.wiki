@@ -107,20 +107,38 @@ When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv1
 
 **Download tightvncserver**
 
-Type `sudo apt-get tightvncserver`
+* Type `sudo apt-get tightvncserver`
 
-Type `vncserver` to start the server. (The first time it will ask for password.)
+* Type `vncserver` to start the server. (The first time it will ask for password.)
 
-Now download [VNC Viewer](http://www.tightvnc.com/download/2.7.10/tightvnc-2.7.10-setup-64bit.msi)
+* Download [VNC Viewer](http://www.tightvnc.com/download/2.7.10/tightvnc-2.7.10-setup-64bit.msi)
 
-When downloaded follow these steps.
-///foto laten zien.
+* Enter "Ip address" followed with `:1` (default)
+
+![tightVNC](http://i57.tinypic.com/f4jhow.png)
+
+* Press "Connect"
+
+* Enter passwoord: "Raspberry" 
+
+![VNC Auth](http://i58.tinypic.com/25zr02q.png)
+
+* Press "ok"
+
+Now you are connected.
+
+**optional**
 
 Download autocutsel to be able to copy paste text from host to pi using VNC.
-type in sudo apt-get install autocutsel.
-Then typ nano /home/pi/.vnc/xstartup.
-Then put autocutsel -fork in there and save. it should look like this.
-#!/bin/sh
+
+type in `sudo apt-get install autocutsel`
+
+Then typ `nano /home/pi/.vnc/xstartup`
+
+Then put `autocutsel -fork` in there and save.
+
+It should look like this.
+`#!/bin/sh
 
 xrdb $HOME/.Xresources
 xsetroot -solid grey
@@ -129,7 +147,7 @@ autocutsel -fork
 #x-window-manager &
 # Fix to make GNOME work
 export XKL_XMODMAP_DISABLE=1
-/etc/X11/Xsession
+/etc/X11/Xsession`
 
 Then reboot the pi or restart the VNC server.
 
