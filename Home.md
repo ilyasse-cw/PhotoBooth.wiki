@@ -29,6 +29,7 @@ To write the .img file on the Raspberry Pi we need [Win32 Disk Imager](http://so
 * Locate the .IMG file with it. (Step 1)
 * select your MicroSD.          (Step 2)
 * Press write.                  (Step 3)
+
 ![Win32DiskImager](http://i60.tinypic.com/3022q6a.png)
 
 **Boot the Pi**
