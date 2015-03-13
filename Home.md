@@ -34,18 +34,23 @@ To write the .img file on the Raspberry Pi we need [Win32 Disk Imager](http://so
 
 ***
 ### Option A:
-**Boot Raspberry Pi with Cables **
-* Plug the UTP cable in
-* Plug the HDMI cable in
-* Plug the USB keyboard in
-* Plug the USB mouse in
+
+**Boot Raspberry Pi with Cables**
+Plug the UTP cable in.
+Plug the HDMI cable in.
+Plug the USB keyboard in.
+Plug the USB mouse in.
+Boot the Raspberry Pi.
+
+### Option B:
 
 **Boot the Pi headless**
-*download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
-1. Host: "Your IP address.
-2. Port: "22"
-3. Enter the username "pi"
-4. Choose password at Initial method and typ your password "raspberry"
+Download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
+1. Host: "Your IP address. (Step 1)
+2. Port: "22"              (Step 2)
+3. Enter username "pi"     (Step 3)
+4. Choose password         (Step 4)
+5. Typ "raspberry"         (Step 5)
 
 When you are booted. you see this (voeg screenshot toe///
 
@@ -97,7 +102,6 @@ Download [winSCP](http://winscp.net/download/winscp570setup.exe).
 Open winSCP.
 Use same connection as putty or type in ip address username and password.
 Now you can transfer files from the host to the pi.
-
 
 
 
