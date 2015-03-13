@@ -16,11 +16,11 @@
 
 Download the latest version of [Raspian](http://www.raspberrypi.org/downloads/). 
 
-_We used RASPBIAN_
-_Debian Wheezy |_
-_Version:February 2015 |_
-_Release date:2015-02-16 |_
-_Kernel version:3.18 _
+_We used RASPBIAN:_
+_Debian Wheezy|_
+_Version:February 2015|_
+_Release date:2015-02-16|_
+_Kernel version:3.18_
 
 To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskiWmager/files/latest/download). 
 
