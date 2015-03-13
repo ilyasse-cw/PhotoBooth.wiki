@@ -12,7 +12,7 @@ Welcome to the PhotoBooth wiki!
 * 1 USB mouse
 * 1 USB keyboard
 * 1 HDMI cable + screen
-* Win32
+* Win32 Disk Imager
 
 **Download and write the Raspian Linux image**
 
@@ -26,6 +26,7 @@ _Release date:2015-02-16 |_
 _Kernel version:3.18 _
 
 To write the .img file we need [Win32 Disk Imager](http://sourceforge.net/projects/win32diskiWmager/files/latest/download). 
+
 Now unpack the Raspian compressed file. You will find an .IMG file.
 Open Win32 Disk Imager and locate the .IMG file with it. Now select your MicroSD and press write. (Add screenshots)
 
@@ -47,12 +48,34 @@ When you are booted. you see this (voeg screenshot toe///
 Press on Expand filesystem so the space on your MicroSD is all usable.
 Go to Internationalization Options and change the keyboard layout. (find right way to do it.)
 Hit oke and reboot.
-Now Type sudo apt-get update.
+Now type sudo apt-get update.
 After that type sudo apt-get upgrade.
 
-Now you can 
+Now you can need to install xrdp.
+type Sudo apt-get install xrdp, when prompted hit enter or y and it will istall.
+Now open "remote Desktop Connection application. 
+Enter the ip address and username "pi" and passwoord "raspberry"
 
+Alternativly you can download VNC server. 
+Download tightvncserver. 
+type sudo apt-get tightvncserver.
+when it is done type vncserver to start the server. (The first time it will ask for password.)
+Now download [VNC Viewer](http://www.tightvnc.com/download/2.7.10/tightvnc-2.7.10-setup-64bit.msi).
+When downloaded follow these steps.
+///foto laten zien.
 
+Download Putty for remote terminal (SSH)
+First go to the raspi-config. 
+Click on advanced set-up.
+Go to SSH and enable it.
+Now open Putty and choose SSH and type in the ip op the pi and choose port 22 (default).
+Now you are able to enter the terminal just with putty.
+
+Download winSCP to be able to use FTP (SFTP).
+Download [winSCP](http://winscp.net/download/winscp570setup.exe).
+Open winSCP.
+Use same connection as putty or type in ip address username and password.
+Now you can transfer files from the host to the pi.
 
 
 
