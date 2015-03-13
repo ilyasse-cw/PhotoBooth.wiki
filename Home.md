@@ -173,6 +173,8 @@ First go to the raspi-config.
 
 * Enable SSH (The should be enabled, but just in case)
 
+* Enable SPI (this will make sure you can use the piface)
+
 * Reboot the Raspberry Pi
 
 * Open Putty 
