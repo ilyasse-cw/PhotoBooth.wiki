@@ -33,14 +33,20 @@ To write the .img file on the Raspberry Pi we need [Win32 Disk Imager](http://so
 ![Win32DiskImager](http://i60.tinypic.com/3022q6a.png)
 
 ***
+# Boot Raspberry Pi
 ### Option A:
 
 **Boot Raspberry Pi with Cables**
-Plug the UTP cable in.
-Plug the HDMI cable in.
-Plug the USB keyboard in.
-Plug the USB mouse in.
-Boot the Raspberry Pi.
+
+* Plug the UTP cable in.
+
+* Plug the HDMI cable in.
+
+* Plug the USB keyboard in.
+
+* Plug the USB mouse in.
+
+* Boot the Raspberry Pi.
 
 ### Option B:
 
