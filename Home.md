@@ -87,19 +87,19 @@ When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv1
 
 * Now open "remote Desktop Connection application" or "verbinding met extern bureaublad". (on the HOST Computer)
 
-Enter "ip address" 
+* Enter "ip address" 
 
-Press "yes" when you get prompted about verification 
+* Press "yes" when you get prompted about verification 
 
-Enter username: "pi" 
+* Enter username: "pi" 
 
-Enter password: "raspberry"  **(Make sure keyboard layout is right)**
+* Enter password: "raspberry"  **(Make sure keyboard layout is right)**
 
-Press "ok"
+* Press "ok"
 
 ### Alternativly you can download VNC server. 
 
-**Download tightvncserver. **
+**Download tightvncserver**
 
 Type `sudo apt-get tightvncserver`
 
