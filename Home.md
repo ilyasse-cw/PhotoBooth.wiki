@@ -73,7 +73,7 @@ When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv1
 
 * Hit "oke" and "reboot"
 
-### Updating & Upgrading packages
+**Updating & Upgrading packages**
 
 * Now type `sudo apt-get update`
 
@@ -81,22 +81,32 @@ When you are booted. you'll see this: ![raspi-config](http://i59.tinypic.com/jv1
 
 **Install XRDP**
 
+* Type `sudo apt-get install xrdp`
 
-type `sudo apt-get install xrdp`
+* When prompted hit "enter" or "y"
 
-when prompted hit "enter" or "y"
-
-Now open "remote Desktop Connection application" or "verbinding met extern bureaublad". (on the HOST Computer)
+* Now open "remote Desktop Connection application" or "verbinding met extern bureaublad". (on the HOST Computer)
 
 Enter "ip address" 
-Enter username: "pi" 
-Enter passwoord: "raspberry"
 
-Alternativly you can download VNC server. 
-Download tightvncserver. 
-type sudo apt-get tightvncserver.
-when it is done type vncserver to start the server. (The first time it will ask for password.)
-Now download [VNC Viewer](http://www.tightvnc.com/download/2.7.10/tightvnc-2.7.10-setup-64bit.msi).
+Press "yes" when you get prompted about verification 
+
+Enter username: "pi" 
+
+Enter password: "raspberry"  **(Make sure keyboard layout is right)**
+
+Press "ok"
+
+### Alternativly you can download VNC server. 
+
+**Download tightvncserver. **
+
+Type `sudo apt-get tightvncserver`
+
+Type `vncserver` to start the server. (The first time it will ask for password.)
+
+Now download [VNC Viewer](http://www.tightvnc.com/download/2.7.10/tightvnc-2.7.10-setup-64bit.msi)
+
 When downloaded follow these steps.
 ///foto laten zien.
 
