@@ -1,5 +1,3 @@
-Welcome to the PhotoBooth wiki!
-
 # Instalation of Raspberry Pi 2
 
 **Requirements**
@@ -19,7 +17,6 @@ Welcome to the PhotoBooth wiki!
 Download the latest version of [Raspian](http://www.raspberrypi.org/downloads/). 
 
 _We used RASPBIAN_
-
 _Debian Wheezy |_
 _Version:February 2015 |_
 _Release date:2015-02-16 |_
