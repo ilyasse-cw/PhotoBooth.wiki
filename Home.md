@@ -62,16 +62,20 @@ Download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
 
 ![Bitvise](http://i57.tinypic.com/2eba0kw.png)
 
+***
+# Setting up Raspberry Pi
+
 When you are booted. you see this (voeg screenshot toe///
 
-Press on "Expand filesystem" (so the space on your MicroSD is all usable.)
+* Press on "Expand filesystem" (so the space on your MicroSD is all usable.)
 
-Go to "Internationalization Options" and change the keyboard layout. (find right way to do it i get eror.)
+* Go to "Internationalization Options" and change the keyboard layout. (find right way to do it i get eror.)
 
-Hit "oke" and "reboot"
+* Hit "oke" and "reboot"
 
-Now type `sudo apt-get update`.
-After that type `sudo apt-get upgrade`.
+* Now type `sudo apt-get update`
+
+* After that type `sudo apt-get upgrade`
 
 **Install XRDP**
 
