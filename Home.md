@@ -189,11 +189,37 @@ Now you are able to enter the terminal just with putty.
 
 ***
 
+**Download winSCP**
+
 Download winSCP to be able to use FTP (SFTP).
+
 Download [winSCP](http://winscp.net/download/winscp570setup.exe).
-Open winSCP.
-Use same connection as putty or type in ip address username and password.
+
+* Open winSCP
+
+* Choose "SFTP" (Step 1)
+
+* Enter "Ip address" (Step 2)
+
+* Enter port "22" (default) (Step 3)
+
+* Enter username: "pi"  (Step 4)
+
+* Enter password: "raspberry"  (Step 5)
+
+![WinSCP](http://i57.tinypic.com/2vtsbaa.png)
+
+* Click on "Log In"
+
 Now you can transfer files from the host to the pi.
+
+![SFTP](http://i57.tinypic.com/13z4ch4.png)
+
+
+***
+
+
+
 
 
 
