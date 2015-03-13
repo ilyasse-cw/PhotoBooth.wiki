@@ -161,19 +161,39 @@ Then reboot Raspberry Pi or restart the VNC server.
 
 ***
 
+**Download Putty**
+
 Download Putty for remote terminal (SSH)
+
 First go to the raspi-config. 
-Click on advanced set-up.
-Go to SSH and enable it.
-Now open Putty and choose SSH and type in the ip op the pi and choose port 22 (default).
+
+* Type `sudo raspi-config`
+
+* Click on "advanced set-up"
+
+* Enable SSH (The should be enabled, but just in case)
+
+* Reboot the Raspberry Pi
+
+* Open Putty 
+
+* Choose SSH (step 1)
+
+* Type in the ip of the Raspberry Pi (step 2)
+
+* Choose port "22" (default) (step 3)
+
+![Putty](http://i60.tinypic.com/29f5wyq.png)
+
 Now you are able to enter the terminal just with putty.
+
+***
 
 Download winSCP to be able to use FTP (SFTP).
 Download [winSCP](http://winscp.net/download/winscp570setup.exe).
 Open winSCP.
 Use same connection as putty or type in ip address username and password.
 Now you can transfer files from the host to the pi.
-
 
 
 
