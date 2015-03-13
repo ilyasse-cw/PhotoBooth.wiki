@@ -45,12 +45,16 @@ Boot the Raspberry Pi.
 ### Option B:
 
 **Boot the Pi headless**
+
 Download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
+
 1. Host: "Your IP address. (Step 1)
 2. Port: "22"              (Step 2)
 3. Enter username "pi"     (Step 3)
 4. Choose password         (Step 4)
 5. Typ "raspberry"         (Step 5)
+
+![Bitvise](http://i57.tinypic.com/2eba0kw.png)
 
 When you are booted. you see this (voeg screenshot toe///
 
