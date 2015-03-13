@@ -54,26 +54,37 @@ To write the .img file on the Raspberry Pi we need [Win32 Disk Imager](http://so
 
 Download [Bitvise SSH Client](http://dl.bitvise.com/BvSshClient-Inst.exe).
 
-1. Host: "Your IP address. (Step 1)
+1. Host: "Your IP address" (Step 1)
 2. Port: "22"              (Step 2)
 3. Enter username "pi"     (Step 3)
-4. Choose password         (Step 4)
+4. Choose "password"         (Step 4)
 5. Typ "raspberry"         (Step 5)
 
 ![Bitvise](http://i57.tinypic.com/2eba0kw.png)
 
 When you are booted. you see this (voeg screenshot toe///
 
-Press on Expand filesystem so the space on your MicroSD is all usable.
-Go to Internationalization Options and change the keyboard layout. (find right way to do it.)
-Hit oke and reboot.
-Now type sudo apt-get update.
-After that type sudo apt-get upgrade.
+Press on "Expand filesystem" (so the space on your MicroSD is all usable.)
 
-Now you can need to install xrdp.
-type Sudo apt-get install xrdp, when prompted hit enter or y and it will istall.
-Now open "remote Desktop Connection application. 
-Enter the ip address and username "pi" and passwoord "raspberry"
+Go to "Internationalization Options" and change the keyboard layout. (find right way to do it i get eror.)
+
+Hit "oke" and "reboot"
+
+Now type `sudo apt-get update`.
+After that type `sudo apt-get upgrade`.
+
+**Install XRDP**
+
+
+type s`udo apt-get install xrdp`
+
+when prompted hit "enter" or "y"
+
+Now open "remote Desktop Connection application" or "verbinding met extern bureaublad". (on the HOST Computer)
+
+Enter "ip address" 
+Enter username: "pi" 
+Enter passwoord: "raspberry"
 
 Alternativly you can download VNC server. 
 Download tightvncserver. 
