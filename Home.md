@@ -138,18 +138,28 @@ Then typ `nano /home/pi/.vnc/xstartup`
 Then put `autocutsel -fork` in there and save.
 
 It should look like this.
-`#!/bin/sh
 
-xrdb $HOME/.Xresources
-xsetroot -solid grey
-autocutsel -fork
-#x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &
-#x-window-manager &
-# Fix to make GNOME work
-export XKL_XMODMAP_DISABLE=1
-/etc/X11/Xsession`
+`#!/bin/sh`
 
-Then reboot the pi or restart the VNC server.
+`xrdb $HOME/.Xresources`
+
+`xsetroot -solid grey`
+
+`autocutsel -fork`
+
+`#x-terminal-emulator -geometry 80x24+10+10 -ls -title "$VNCDESKTOP Desktop" &`
+
+`#x-window-manager &`
+
+`# Fix to make GNOME work`
+
+`export XKL_XMODMAP_DISABLE=1`
+
+`/etc/X11/Xsession`
+
+Then reboot Raspberry Pi or restart the VNC server.
+
+***
 
 Download Putty for remote terminal (SSH)
 First go to the raspi-config. 
